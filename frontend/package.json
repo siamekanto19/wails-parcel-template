@@ -4,8 +4,8 @@
   "description": "",
   "source": "./src/index.html",
   "scripts": {
-    "dev": "parcel watch",
-    "build": "parcel build",
+    "dev": "node init && parcel watch",
+    "build": "node init && parcel build",
     "test": "echo \"Error: no test specified\" && exit 1"
   },
   "keywords": [],
